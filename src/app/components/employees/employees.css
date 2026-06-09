@@ -1,0 +1,33 @@
+.employee-page {
+  background: rgb(64, 33, 33);
+  border-radius: 28px;
+  padding: 32px;
+  box-shadow: 0 18px 40px rgba(14, 39, 92, 0.12);
+}
+
+.employee-page h2 {
+  margin-top: 0;
+  color: #0d47a1;
+}
+
+.employee-page p {
+  color: #5a6a93;
+  margin: 10px 0 0;
+}
+
+.employee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.employee-card {
+  background: linear-gradient(180deg, #3a0543, #ffffff);
+  border: 1px solid rgba(13, 67, 161, 0.1);
+  border-radius: 18px;
+  padding: 18px 20px;
+  color: #1d2d55;
+  font-weight: 600;
+  box-shadow: 0 12px 28px rgba(13, 67, 161, 0.06);
+}

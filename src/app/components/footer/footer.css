@@ -1,0 +1,15 @@
+footer {
+  text-align: center;
+  background: rgba(255,255,255,0.12);
+  color: #0d1218;
+  padding: 20px 16px;
+  border-radius: 18px;
+  margin-top: 24px;
+  border: 1px solid rgba(255,255,255,0.16);
+  backdrop-filter: blur(16px);
+}
+
+footer small {
+  display: block;
+  color: #6583d0;
+}
